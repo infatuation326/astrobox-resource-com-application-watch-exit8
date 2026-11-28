@@ -2,7 +2,7 @@
   "item": {
     "id": "com.aerostudio.exit8",
     "restype": "quick_app",
-    "name": "8号出口 · 腕上横屏悬疑",
+    "name": "8号出口",
     "description": "你被困在无限循环的地铁通道中。\n专为小米手环 Pro 系列打造的横屏全面屏第一人称伪 3D 心理悬疑游戏！仔细观察大叔、海报、防火门与出口牌：发现异常立刻回头，正常继续前行。\n收录 23 种诡异异常与完整图鉴，内置无尽模式、通关解锁噩梦模式及 S 级无失误彩蛋，搭配线性马达双拍心跳震动，在腕上逃离 8 号出口。",
     "preview": [
       "media/preview_2_anomalies_compressed.webp",
@@ -28,12 +28,12 @@
     },
     {
       "title": "兑换网站",
-      "url": "https://exit8-activate.pages.dev/",
+      "url": "https://exit8-activate.pages.dev",
       "icon": "link"
     },
     {
       "title": "关于我",
-      "url": "https://aero-studio-a7i.pages.dev/",
+      "url": "https://aero-studio-a7i.pages.dev",
       "icon": "globe"
     }
   ],
