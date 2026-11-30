@@ -47,6 +47,21 @@
       "version": "1.0.0",
       "file_name": "downloads/com.aerostudio.exit8.release.1.0.0.rpk",
       "versionCode": 1
+    },
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.aerostudio.exit8.redmi-watch-5-6.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.aerostudio.exit8.redmi-watch-5-6.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.aerostudio.exit8.redmi-watch-5-6.release.1.0.0.rpk",
+      "versionCode": 1
     }
   },
   "ext": {}
